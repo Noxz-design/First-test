@@ -1,1 +1,1 @@
-csbstuden.py
+input csbstudent
